@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miguel Sobreira Moreira N°29 | Blog de Futebol</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div>
+        <h1>Blog de Futebol</h1>
+        <p>Vou compartilhar conhecimentos sobre futebol, partidas e táticas.</p>
+      </div>
+      <button id="btnModoEscuro" onclick="alternarModoEscuro()">🌙 Modo Escuro</button>
+    </div>
+  </header>
+
+  <main class="posts-container">
+    <!-- Post 1 -->
+    <article class="card">
+      <div class="badge-icone badge-azul">⚽</div>
+      <h2>Meu primeiro post</h2>
+      <p class="autor">Por: Miguel Sobreira Moreira N°29</p>
+      <p class="texto-post">
+        Boas-vindas ao meu novo blog! Aqui vou compartilhar análises de jogos, táticas e curiosidades do futebol.
+      </p>
+
+      <div class="espaco-imagem">
+        <img src="futebol.jpeg" alt="Imagem relacionada a futebol">
+      </div>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">👍 <span>0</span></button>
+      </div>
+    </article>
+
+    <!-- Post 2 -->
+    <article class="card">
+      <div class="badge-icone badge-vermelho">🏆</div>
+      <h2>A evolução das táticas no futebol</h2>
+      <p class="autor">Por: Miguel Sobreira Moreira N°29</p>
+      <p class="texto-post">
+        Dos esquemas clássicos até a pressão alta moderna, a forma de jogar futebol se transformou com a tecnologia e análise tática.
+      </p>
+
+      <div class="espaco-imagem">
+        <img src="futebol 2.jpg" alt="Táticas e jogadas no futebol">
+      </div>
+
+      <p class="fonte">Fonte: <a href="#">História do Futebol</a></p>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">👍 <span>0</span></button>
+      </div>
+    </article>
+
+    <!-- Post 3 -->
+    <article class="card">
+      <div class="badge-icone badge-verde">👟</div>
+      <h2>Como funciona a preparação física</h2>
+      <p class="autor">Por: Miguel Sobreira Moreira N°29</p>
+      <p class="texto-post">
+        O treino físico no futebol moderno ajuda os jogadores a manter intensidade, resistência e prevenção de lesões durante os 90 minutos.
+      </p>
+
+      <div class="espaco-imagem">
+        <img src="futebol3.png" alt="Preparação física no futebol">
+      </div>
+
+      <p class="fonte">Fonte: <a href="#">Guia Esportivo</a></p>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">👍 <span>0</span></button>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blog de Futebol — Desenvolvido por Miguel Sobreira Moreira N°29</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
